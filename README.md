@@ -1,3 +1,5 @@
+
+
 # docker-distcc
 distcc image
 base on:
@@ -7,7 +9,7 @@ distcc 3.1
 ## Useage:
 - run with docker-run
 ```shell
-docker run -d --name distcc-server -e NETWORK=10.0.0.1/16 -p 3632:3632 --user distccd choldrim/distcc
+docker run -d --name distcc-server -e NETWORK=10.0.0.1/16 -e JOBS=3 -p 3632:3632 --user distccd choldrim/distcc
 ```
 
 - (or run with docker-compose)
@@ -20,5 +22,3 @@ docker-compose up -d
 ```shell
 docker logs -f distcc-server
 ```
-
-
